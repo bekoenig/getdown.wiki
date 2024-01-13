@@ -2,9 +2,8 @@ Migrating from Getdown 1.8 to 2.0
 
 ## General
 
-* groupId has moved from A to B
-* package root has moved from A to B
-* minimum runtime is java 8
+* groupId and package root have moved from `com.threerings.getdown` to `io.github.bekoenig.getdown`
+* increased java runtime to version 8
 
 ## Logging
 
