@@ -2,7 +2,7 @@ Migrating from Getdown 1.8 to 2.0
 
 ## Logging
 
-For a better integration of getdown-core and logging customization, logging has moved from java.util.logging to slf4j using logback.
+For a better integration of getdown-core and logging customization, logging has moved to slf4j using logback.
 
 Some log levels have new labels:
 * WARNING => WARN
