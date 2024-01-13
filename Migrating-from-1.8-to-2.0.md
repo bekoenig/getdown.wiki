@@ -1,5 +1,11 @@
 Migrating from Getdown 1.8 to 2.0
 
+## General
+
+* groupId has moved from A to B
+* package root has moved from A to B
+* minimum runtime is java 8
+
 ## Logging
 
 For a better integration of getdown-core and logging customization, logging has moved to slf4j using logback.
@@ -11,3 +17,10 @@ Some log levels have new labels:
 The additional logging parameters have a new format:
 * Before: `2024/01/13 14:53:30.606 INFO info [key1=value1, key2=value2]`
 * Now:    `2024/01/13 14:53:30.606 INFO info key1="value1" key2="value2"`
+
+## Internals
+
+* increased compiler target from java 6 to java 8 
+* dropped dependency [samskivert library](https://github.com/samskivert/samskivert) and inlined necessary code
+* removed custom logging facade
+* replaced base64 implementation from android with `java.util.Base64`
