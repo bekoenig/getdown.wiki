@@ -15,7 +15,7 @@ Some log levels have new labels:
 
 The additional logging parameters have a new format:
 * Before: `2024/01/13 14:53:30.606 INFO info [key1=value1, key2=value2]`
-* Now:    `2024/01/13 14:53:30.606 INFO info key1="value1" key2="value2"`
+* Now:    `2024/01/13 14:53:30.606 INFO info key1=value1 key2=value2`
 
 ## Internals
 
