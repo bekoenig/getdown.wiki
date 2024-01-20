@@ -19,10 +19,12 @@ Additional parameters are logged without square brackets:
 
 The resulting failure exception is logged with the consistent pattern:  
 
-`**2024/01/20 07:17:25.105 ERROR** Exception in thread "Getdown" 
+```
+**2024/01/20 07:17:25.105 ERROR** Exception in thread "Getdown" 
 java.lang.RuntimeException: m.missing_appbase
 	at io.github.bekoenig.getdown.data.Application.initBase(Application.java:655)
-	at ...`
+	at ...
+```
 
 ## Internals
 
