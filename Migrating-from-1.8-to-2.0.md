@@ -13,9 +13,20 @@ Some log levels have new labels:
 * WARNING => WARN
 * SEVERE => ERROR
 
-The additional logging parameters have a new format:
+Additional parameters are logged without square brackets:
 * Before: `2024/01/13 14:53:30.606 INFO info [key1=value1, key2=value2]`
 * Now:    `2024/01/13 14:53:30.606 INFO info key1=value1 key2=value2`
+
+The resulting failure exception is logged with the consistent pattern:  
+
+`2024/01/20 07:06:55.051 ERROR Execution failed 
+java.lang.RuntimeException: m.missing_appbase
+	at io.github.bekoenig.getdown.data.Application.initBase(Application.java:655)
+	at io.github.bekoenig.getdown.data.Application.init(Application.java:634)
+	at io.github.bekoenig.getdown.launcher.Getdown.readConfig(Getdown.java:241)
+	at io.github.bekoenig.getdown.launcher.Getdown.detectProxy(Getdown.java:213)
+	at io.github.bekoenig.getdown.launcher.Getdown.run(Getdown.java:205)
+	at io.github.bekoenig.getdown.launcher.Getdown$1.run(Getdown.java:73)`
 
 ## Internals
 
