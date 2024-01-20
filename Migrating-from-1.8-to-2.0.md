@@ -21,8 +21,8 @@ The resulting failure exception is logged with timestamp and level:
 ```
 2024/01/20 07:17:25.105 ERROR Exception in thread "Getdown" 
 java.lang.RuntimeException: m.missing_appbase
-	at io.github.bekoenig.getdown.data.Application.initBase(Application.java:655)
-	at ...
+  at io.github.bekoenig.getdown.data.Application.initBase(Application.java:655)
+  at ...
 ```
 
 ## Internals
