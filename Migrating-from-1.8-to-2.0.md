@@ -19,7 +19,17 @@ Additional parameters are logged without square brackets:
 
 The resulting failure exception is logged with the consistent pattern:  
 
-`2024/01/20 07:06:55.051 ERROR Execution failed 
+* Before: `2024/01/20 07:15:34:092 INFO Using 'appbase' from bootstrap config [appbase=null]
+Exception in thread "Getdown" java.lang.RuntimeException: m.missing_appbase
+	at com.threerings.getdown.data.Application.initBase(Unknown Source)
+	at com.threerings.getdown.data.Application.init(Unknown Source)
+	at com.threerings.getdown.launcher.Getdown.readConfig(Unknown Source)
+	at com.threerings.getdown.launcher.Getdown.detectProxy(Unknown Source)
+	at com.threerings.getdown.launcher.Getdown.run(Unknown Source)
+	at com.threerings.getdown.launcher.a.run(Unknown Source)
+`* Now:
+`2024/01/20 07:17:25.104 INFO Using 'appbase' from bootstrap config appbase=null
+2024/01/20 07:17:25.105 ERROR Exception in thread "Getdown" 
 java.lang.RuntimeException: m.missing_appbase
 	at io.github.bekoenig.getdown.data.Application.initBase(Application.java:655)
 	at io.github.bekoenig.getdown.data.Application.init(Application.java:634)
