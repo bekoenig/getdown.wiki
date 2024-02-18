@@ -38,7 +38,7 @@ Here is an example applet tag:
 <object height="253" width="424" type="application/x-java-applet;version=1.5"
         archive="https://myapp.com/client/getdown-client.jar">
   <param name="archive" value="https://myapp.com/client/getdown-client.jar"/>
-  <param name="code" value="com.threerings.getdown.launcher.GetdownApplet"/>
+  <param name="code" value="io.github.bekoenig.getdown.launcher.GetdownApplet"/>
   <param name="appname" value="myapp"/>
   <param name="appbase" value="https://myapp.com/client/"/>
   <param name="bgimage" value="https://myapp.com/client//background.png"/>
@@ -109,7 +109,7 @@ at the same time as you generate your `digest.txt` file. Simply supply the path 
 its password and the alias of the key to use for signing to the `<digest>` Ant task:
 
 ```xml
-<taskdef name="digest" classname="com.threerings.getdown.tools.DigesterTask"
+<taskdef name="digest" classname="io.github.bekoenig.getdown.tools.DigesterTask"
          classpathref="getdown.classpath"/>
 <property file="certificate.properties"/>
 <digest appdir="${app_dir}" keystore="${sign.keystore}" storepass="${sign.storepass}"

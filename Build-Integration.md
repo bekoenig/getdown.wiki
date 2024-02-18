@@ -4,7 +4,7 @@ As described in the [quick start](Quick-Start) documentation, it is necessary to
 digester to create a `digest.txt` file when building your application deployment. This can be done
 as a part of your app build.
 
-You may also wish to look at the [Getdown Testapp](https://github.com/threerings/getdown-testapp)
+You may also wish to look at the [Getdown Testapp](https://github.com/bekoenig/getdown-testapp)
 project which shows a simple app with a Maven build that creates all the necessary files to update
 the app via Getdown.
 
@@ -29,9 +29,9 @@ with the desired Getdown version):
 
 ```xml
 <artifact:dependencies pathId="getdown.classpath">
-  <dependency groupId="com.threerings.getdown" artifactId="getdown-ant" version="X.Y"/>
+  <dependency groupId="io.github.bekoenig.getdown" artifactId="getdown-ant" version="X.Y"/>
 </artifact:dependencies>
-<taskdef name="digest" classname="com.threerings.getdown.tools.DigesterTask"
+<taskdef name="digest" classname="io.github.bekoenig.getdown.tools.DigesterTask"
          classpathref="getdown.classpath"/>
 <digest appdir="${app_build_dir}"/>
 ```
@@ -39,13 +39,13 @@ with the desired Getdown version):
 ### Manual Dependencies
 
 If you manage your dependencies manually, you can simply download `getdown-ant-X.Y.jar` from
-[Maven Central](http://repo2.maven.org/maven2/com/threerings/getdown/getdown-ant) and put it
+[Maven Central](http://repo2.maven.org/maven2/io/github/bekoenig/getdown/getdown-ant) and put it
 somewhere accessible to your build system.
 
 Then use the following Ant code to create your digest file:
 
 ```xml
-<taskdef name="digest" classname="com.threerings.getdown.tools.DigesterTask"
+<taskdef name="digest" classname="io.github.bekoenig.getdown.tools.DigesterTask"
          classpath="path/to/getdown-ant-X.Y.jar"/>
 <digest appdir="${app_build_dir}"/>
 ```

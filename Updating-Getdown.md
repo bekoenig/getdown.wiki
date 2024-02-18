@@ -80,7 +80,7 @@ The end result is that the `getdown.jar` file is updated with the contents of th
 file and the next time the application is launched, it will be using the upgraded version of
 Getdown to do so.
 
-[Getdown test app]: https://github.com/threerings/getdown-testapp
-[getdown.txt]: https://github.com/threerings/getdown-testapp/blob/master/src/main/getdown/getdown.txt
-[pom.xml]: https://github.com/threerings/getdown-testapp/blob/master/pom.xml
-[TestApp.java]: https://github.com/threerings/getdown-testapp/blob/master/src/main/java/com/threerings/testapp/TestApp.java
+[Getdown test app]: https://github.com/bekoenig/getdown-testapp
+[getdown.txt]: https://github.com/bekoenig/getdown-testapp/blob/master/src/main/getdown/getdown.txt
+[pom.xml]: https://github.com/bekoenig/getdown-testapp/blob/master/pom.xml
+[TestApp.java]: https://github.com/bekoenig/getdown-testapp/blob/master/src/main/java/io/github/bekoenig/testapp/TestApp.java

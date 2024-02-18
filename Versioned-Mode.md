@@ -96,7 +96,7 @@ caching prevents Getdown from discovering the latest version of the app via the 
 Note that if your app is allowed to run in *[[offline mode|Getdown Dot Text#allow_offline]]*, Getdown will delete the `version.txt` file once it has used it to update to the version specified in that file.
 
 Getdown includes code that aids in this last-resort update process. See `updateVersionAndRelaunch`
-in [LaunchUtil](https://github.com/threerings/getdown/blob/master/src/main/java/com/threerings/getdown/util/LaunchUtil.java).
+in [LaunchUtil](https://github.com/bekoenig/getdown/blob/master/core/src/main/java/io/github/bekoenig/getdown/util/LaunchUtil.java).
 
 ### Using Patch Files
 
@@ -123,14 +123,14 @@ to discover intermediate versions and attempt to apply successive patch files, n
 guaranteed to be a good idea as it could end up downloading more data than the file-by-file
 approach if the same resource changes repeatedly from version to version.
 
-Patch files are generated using `com.threerings.getdown.tools.Differ`. Patch files are in `JarDiff`
+Patch files are generated using `io.github.bekoenig.getdown.tools.Differ`. Patch files are in `JarDiff`
 format, but the Getdown jar diff generator is more robust than the one included with Java Web
 Start. Assuming you have three versions of your app in directories named `1`, `2` and `3` (where 3
 is the latest version), you can generate patch files from version 1 to 3 and version 2 to 3 like
 so:
 
-    java -classpath getdown-1.x.jar com.threerings.getdown.tools.Differ 3 1
-    java -classpath getdown-1.x.jar com.threerings.getdown.tools.Differ 3 2
+    java -classpath getdown-x.y.jar io.github.bekoenig.getdown.tools.Differ 3 1
+    java -classpath getdown-x.y.jar io.github.bekoenig.getdown.tools.Differ 3 2
 
 The patch files will be placed into the `3` directory with the correct name. This process can
 easily be integrated into an Ant build script (or a Maven build using the Maven Ant plugin) using

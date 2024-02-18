@@ -3,7 +3,7 @@ _A quick introduction to Getdown_
 Here we'll walk you through the basic structure of a Getdown project and the steps needed to create
 and serve it.
 
-Note: there is also a simple [demonstration app](https://github.com/threerings/getdown-testapp)
+Note: there is also a simple [demonstration app](https://github.com/bekoenig/getdown-testapp)
 which you can inspect to see all of these parts fully assembled.
 
 ## Metafiles
@@ -53,9 +53,9 @@ be downloaded:
 
 ## digest.txt
 
-The `digest.txt` file is created by running `com.threerings.getdown.tools.Digester` on your Getdown
+The `digest.txt` file is created by running `io.github.bekoenig.getdown.tools.Digester` on your Getdown
 project directory. First download `getdown-core-X.Y.jar` from
-[Maven Central](https://repo.maven.apache.org/maven2/com/threerings/getdown/getdown-core).
+[Maven Central](https://repo.maven.apache.org/maven2/io/github/bekoenig/getdown/getdown-core).
 
 Now, supposing you have a directory structure that looks like so:
 
@@ -64,7 +64,7 @@ Now, supposing you have a directory structure that looks like so:
 
 You can generate the `digest.txt` file like so:
 
-    % java -classpath getdown-core-X.Y.jar com.threerings.getdown.tools.Digester myapp
+    % java -classpath getdown-core-X.Y.jar io.github.bekoenig.getdown.tools.Digester myapp
 
 Where `myapp` is the path to the `myapp` directory that contains your client files. This will
 report:
@@ -88,7 +88,7 @@ via normal HTTP.
 
 To test that your application is working. You can do the following: download the
 `getdown-launcher-X.Y.jar` client jar file from
-[Maven Central](https://repo.maven.apache.org/maven2/com/threerings/getdown/getdown-launcher),
+[Maven Central](https://repo.maven.apache.org/maven2/io/github/bekoenig/getdown/getdown-launcher),
 then create a "stub" installation directory that looks like the following (rename the downloaded
 `getdown-launcher-X.Y.jar` to `getdown.jar`):
 
@@ -135,4 +135,4 @@ attempts to download a new version of the application. For details on this mode 
 
 See the main [documentation](Home) page for more details.
 
-[Maven Central]: https://repo.maven.apache.org/maven2/com/threerings/getdown/
+[Maven Central]: https://repo.maven.apache.org/maven2/io/github/bekoenig/getdown/

@@ -314,7 +314,7 @@ This specifies the main entry point of your application (the class which contain
 which is to be invoked to start your application). It should be a fully qualified Java class name.
 For example:
 
-    class = com.threerings.bang.client.BangApp
+    class = io.github.bekoenig.bang.client.BangApp
 
 The specified class should exist in one of the jar files configured with the `code` directive.
 
