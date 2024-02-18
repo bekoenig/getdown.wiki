@@ -1,4 +1,4 @@
-Migrating from Getdown 1.8 to 2.0
+_Migrating from Getdown 1.8 to 2.0_
 
 ## General
 
@@ -33,3 +33,4 @@ java.lang.RuntimeException: m.missing_appbase
 * dropped dependency [samskivert library](https://github.com/samskivert/samskivert) and inlined necessary code
 * removed custom logging facade
 * replaced base64 implementation from android with `java.util.Base64`
+* disabled obfuscation and compression with proguard
