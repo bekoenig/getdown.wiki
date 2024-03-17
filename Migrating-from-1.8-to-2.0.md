@@ -10,8 +10,8 @@ _Migrating from Getdown 1.8 to 2.0_
 1) For a better integration of getdown-core and logging customization, logging has moved to slf4j using logback.
 
 2) Some log levels have new identifiers:
-* WARNING => WARN
-* SEVERE => ERROR
+* WARNING is now WARN
+* SEVERE is now ERROR
 
 3) Parameters in logging message are inserted using placeholders.
 
