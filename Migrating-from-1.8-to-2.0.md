@@ -4,6 +4,7 @@ _Migrating from Getdown 1.8 to 2.0_
 
 * groupId and package root have moved from `com.threerings.getdown` to `io.github.bekoenig.getdown`
 * increased runtime to java 8
+* published standalone jar for getdown-core and -launcher with classifier `jar-with-dependencies`
 
 ## Logging
 
