@@ -2,9 +2,9 @@ _Migrating from Getdown 1.8 to 2.0_
 
 ## General
 
-* groupId and package root have moved from `com.threerings.getdown` to `io.github.bekoenig.getdown`
-* increased runtime to java 8
-* published standalone jar for getdown-core and -launcher with classifier `jar-with-dependencies`
+* groupId and package changed from `com.threerings.getdown` to `io.github.bekoenig.getdown`
+* minimum runtime is java 8
+* standalone jar for getdown-core and -launcher have classifier `jar-with-dependencies`
 
 ## Logging
 
@@ -27,11 +27,3 @@ java.lang.RuntimeException: m.missing_appbase
   at io.github.bekoenig.getdown.data.Application.initBase(Application.java:655)
   at ...
 ```
-
-## Internals
-
-* increased compile target from java 6 to java 8 
-* dropped dependency [samskivert library](https://github.com/samskivert/samskivert) and inlined necessary code
-* removed custom logging facade
-* replaced base64 implementation from android with `java.util.Base64`
-* disabled obfuscation and compression with proguard
