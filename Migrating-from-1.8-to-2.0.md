@@ -30,7 +30,7 @@ java.lang.RuntimeException: m.missing_appbase
 
 ## Internals
 
-* increased compiler target from java 6 to java 8 
+* increased compile target from java 6 to java 8 
 * dropped dependency [samskivert library](https://github.com/samskivert/samskivert) and inlined necessary code
 * removed custom logging facade
 * replaced base64 implementation from android with `java.util.Base64`
