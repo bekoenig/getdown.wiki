@@ -5,6 +5,7 @@ _Migrating from Getdown 1.8 to 2.0_
 * groupId and package changed from `com.threerings.getdown` to `io.github.bekoenig.getdown`
 * minimum runtime is java 8
 * standalone jar for getdown-core and -launcher have classifier `jar-with-dependencies`
+* disabled obfuscation and compression with proguard for better troubleshooting
 
 ## Logging
 
