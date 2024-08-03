@@ -28,3 +28,7 @@ java.lang.RuntimeException: m.missing_appbase
   at io.github.bekoenig.getdown.data.Application.initBase(Application.java:655)
   at ...
 ```
+
+6) Process outputs are passed directly to logging
+
+7) On enabled debugging mode (debug=true), standard outputs from process are logged at debug level 
